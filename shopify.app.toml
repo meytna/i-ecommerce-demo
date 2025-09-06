@@ -2,7 +2,7 @@
 
 client_id = "91de03d1e8883100a1bf28771030525c"
 name = "icommerce-demo"
-application_url = "https://tanks-golf-accuracy-corpus.trycloudflare.com"
+application_url = "https://arm-coral-color-conclusions.trycloudflare.com"
 embedded = true
 handle = "icommerce-demo"
 
@@ -26,7 +26,7 @@ api_version = "2025-07"
 scopes = "write_products"
 
 [auth]
-redirect_urls = ["https://tanks-golf-accuracy-corpus.trycloudflare.com/auth/callback", "https://tanks-golf-accuracy-corpus.trycloudflare.com/auth/shopify/callback", "https://tanks-golf-accuracy-corpus.trycloudflare.com/api/auth/callback"]
+redirect_urls = ["https://arm-coral-color-conclusions.trycloudflare.com/auth/callback", "https://arm-coral-color-conclusions.trycloudflare.com/auth/shopify/callback", "https://arm-coral-color-conclusions.trycloudflare.com/api/auth/callback"]
 
 [pos]
 embedded = false
